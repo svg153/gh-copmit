@@ -82,3 +82,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 <p align="center">
   If you find this extension useful, consider giving it a ⭐ on <a href="https://github.com/svg153/gh-copmit">GitHub</a>!
 </p>
+
+[![CI](https://github.com/svg153/gh-copmit/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/gh-copmit/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  C[Commits] --> M[gh-copmit] --> R[Conventional commits]
+```
